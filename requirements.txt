@@ -1,5 +1,5 @@
 fastmcp>=4.2.9
-mcp>=2.0.0
+mcp>=2.4.1
 SQLAlchemy>=2.0.0
 pandas>=3.0.6
 numpy>=2.5.3
